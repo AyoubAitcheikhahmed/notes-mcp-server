@@ -1,0 +1,14 @@
+# Coding standards
+- Keep code maintainable: small focused functions, no throwaway hacks.
+- Prioritize readability: descriptive names, consistent formatting, minimal but clear comments.
+- Follow project/industry best practices for errors, dependencies, security.
+
+# Architecture & layering
+- Separate concerns cleanly: UI handles presentation; move logic into services or hooks; data access stays isolated.
+- Encourage reuse: extend existing abstractions before creating new ones; avoid duplication.
+
+# Workflow discipline
+- Limit diffs to one concern; don’t touch unrelated files or styles.
+- Match existing conventions—lint rules, naming, folder structure.
+
+
